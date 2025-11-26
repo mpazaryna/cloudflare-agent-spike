@@ -1,0 +1,7 @@
+name = "agent-spike"
+compatibility_date = "2025-11-24"
+type = "javascript"
+
+# Optional: set your account_id and workers_dev settings before deploy
+# account_id = "your-cloudflare-account-id"
+# workers_dev = true
